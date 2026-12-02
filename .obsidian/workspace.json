@@ -30,54 +30,6 @@
               "icon": "lucide-file",
               "title": "街霸学习笔记"
             }
-          },
-          {
-            "id": "178f71cab36e8164",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "永久笔记(permanent note)/街霸6-朱莉学习笔记.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": true,
-                "backlinkOpts": {
-                  "collapseAll": false,
-                  "extraContext": false,
-                  "sortOrder": "alphabetical",
-                  "showSearch": false,
-                  "searchQuery": "",
-                  "backlinkCollapsed": false,
-                  "unlinkedCollapsed": true
-                }
-              },
-              "icon": "lucide-file",
-              "title": "街霸6-朱莉学习笔记"
-            }
-          },
-          {
-            "id": "9151a59fc263a082",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "永久笔记(permanent note)/街霸6-隆学习笔记.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": true,
-                "backlinkOpts": {
-                  "collapseAll": false,
-                  "extraContext": false,
-                  "sortOrder": "alphabetical",
-                  "showSearch": false,
-                  "searchQuery": "",
-                  "backlinkCollapsed": false,
-                  "unlinkedCollapsed": true
-                }
-              },
-              "icon": "lucide-file",
-              "title": "街霸6-隆学习笔记"
-            }
           }
         ]
       }
@@ -303,13 +255,15 @@
       "periodic-notes:Open this week": false
     }
   },
-  "active": "8cf3e0a05d0eabca",
+  "active": "dcde24ebfb62ed2a",
   "lastOpenFiles": [
     "永久笔记(permanent note)/街霸6-朱莉学习笔记.md",
     "永久笔记(permanent note)/街霸学习笔记.md",
+    "永久笔记(permanent note)/街霸6-ALEX学习笔记.md",
+    "永久笔记(permanent note)/街霸6-XX学习笔记.md",
+    "永久笔记(permanent note)/街霸6-XX学习笔记 1.md",
     "永久笔记(permanent note)/街霸6-隆学习笔记.md",
     "永久笔记(permanent note)/街霸6-金伯利学习笔记.md",
-    "永久笔记(permanent note)/街霸6-XX学习笔记.md",
     "永久笔记(permanent note)/街霸6-雅思敏学习笔记.md",
     "永久笔记(permanent note)/街霸6-不知火舞学习笔记.md",
     "街霸6博弈论.md",
@@ -328,10 +282,8 @@
     "永久笔记(permanent note)/街霸6-嘉米学习笔记.md",
     "永久笔记(permanent note)/街霸6-桑吉亚夫学习笔记.md",
     "永久笔记(permanent note)/街霸6-艾德学习笔记.md",
-    "永久笔记(permanent note)/街霸6-ALEX学习笔记.md",
     "永久笔记(permanent note)/街霸6-拉希德学习笔记.md",
     "永久笔记(permanent note)/街霸6-布兰卡学习笔记.md",
-    "永久笔记(permanent note)/街霸6-本田学习笔记.md",
     "Pasted image 20260607173329.png",
     "Pasted image 20260607173315.png",
     "附件/Large Files/性学观止(插图第6版)贺兰特·凯查杜里安_扫描版.pdf",

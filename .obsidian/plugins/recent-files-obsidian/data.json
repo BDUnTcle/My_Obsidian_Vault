@@ -9,16 +9,20 @@
       "path": "永久笔记(permanent note)/街霸6-朱莉学习笔记.md"
     },
     {
+      "basename": "街霸6-ALEX学习笔记",
+      "path": "永久笔记(permanent note)/街霸6-ALEX学习笔记.md"
+    },
+    {
+      "basename": "街霸6-XX学习笔记",
+      "path": "永久笔记(permanent note)/街霸6-XX学习笔记.md"
+    },
+    {
       "basename": "街霸6-隆学习笔记",
       "path": "永久笔记(permanent note)/街霸6-隆学习笔记.md"
     },
     {
       "basename": "街霸6-金伯利学习笔记",
       "path": "永久笔记(permanent note)/街霸6-金伯利学习笔记.md"
-    },
-    {
-      "basename": "街霸6-XX学习笔记",
-      "path": "永久笔记(permanent note)/街霸6-XX学习笔记.md"
     },
     {
       "basename": "街霸6-雅思敏学习笔记",
@@ -91,10 +95,6 @@
     {
       "basename": "街霸6-艾德学习笔记",
       "path": "永久笔记(permanent note)/街霸6-艾德学习笔记.md"
-    },
-    {
-      "basename": "街霸6-ALEX学习笔记",
-      "path": "永久笔记(permanent note)/街霸6-ALEX学习笔记.md"
     },
     {
       "basename": "街霸6-拉希德学习笔记",
@@ -195,10 +195,6 @@
     {
       "basename": "《搭讪圣经》读书笔记",
       "path": "《搭讪圣经》读书笔记.md"
-    },
-    {
-      "basename": "[性学观止（插图第 6 版）]. 贺兰特·凯查杜里安. 扫描版. Pdf",
-      "path": "[性学观止（插图第 6 版）]. 贺兰特·凯查杜里安. 扫描版. Pdf.md"
     }
   ],
   "omittedPaths": [],
