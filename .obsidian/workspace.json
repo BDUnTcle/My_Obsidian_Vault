@@ -30,8 +30,33 @@
               "icon": "lucide-file",
               "title": "街霸学习笔记"
             }
+          },
+          {
+            "id": "cab9a3cc3a4576c4",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "瞬时笔记(fleetting note)/街霸6每日练习记录.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "icon": "lucide-file",
+              "title": "街霸6每日练习记录"
+            }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -257,8 +282,9 @@
   },
   "active": "dcde24ebfb62ed2a",
   "lastOpenFiles": [
-    "永久笔记(permanent note)/街霸6-朱莉学习笔记.md",
     "永久笔记(permanent note)/街霸学习笔记.md",
+    "瞬时笔记(fleetting note)/街霸6每日练习记录.md",
+    "永久笔记(permanent note)/街霸6-朱莉学习笔记.md",
     "永久笔记(permanent note)/街霸6-ALEX学习笔记.md",
     "永久笔记(permanent note)/街霸6-XX学习笔记.md",
     "永久笔记(permanent note)/街霸6-XX学习笔记 1.md",
@@ -271,7 +297,6 @@
     "永久笔记(permanent note)/街霸6-卢克学习笔记.md",
     "永久笔记(permanent note)/街霸6-杰米学习笔记.md",
     "永久笔记(permanent note)/饮食计划.md",
-    "瞬时笔记(fleetting note)/街霸6每日练习记录.md",
     "《中国男性究极进化手册》读书笔记.md",
     "附件/中国男性究极进化手册 第三版无密码.pdf",
     "永久笔记(permanent note)/街霸6-肯学习笔记.md",
