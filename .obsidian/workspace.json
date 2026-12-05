@@ -54,8 +54,21 @@
               "icon": "lucide-file",
               "title": "街霸6-朱莉学习笔记"
             }
+          },
+          {
+            "id": "2c20c3acced8a230",
+            "type": "leaf",
+            "state": {
+              "type": "release-notes",
+              "state": {
+                "currentVersion": "1.15.1"
+              },
+              "icon": "lucide-book-up",
+              "title": "版本说明 1.15.1"
+            }
           }
-        ]
+        ],
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -281,9 +294,9 @@
   },
   "active": "dcde24ebfb62ed2a",
   "lastOpenFiles": [
-    "永久笔记(permanent note)/街霸6-卢克学习笔记.md",
     "永久笔记(permanent note)/街霸学习笔记.md",
     "永久笔记(permanent note)/街霸6-朱莉学习笔记.md",
+    "永久笔记(permanent note)/街霸6-卢克学习笔记.md",
     "瞬时笔记(fleetting note)/街霸6每日练习记录.md",
     "永久笔记(permanent note)/街霸6-XX学习笔记.md",
     "永久笔记(permanent note)/街霸6-不知火舞学习笔记.md",
