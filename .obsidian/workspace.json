@@ -32,6 +32,30 @@
             }
           },
           {
+            "id": "53e3e6ef2209b025",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "永久笔记(permanent note)/街霸6-隆学习笔记.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "icon": "lucide-file",
+              "title": "街霸6-隆学习笔记"
+            }
+          },
+          {
             "id": "da2fa60c1cc94478",
             "type": "leaf",
             "state": {
@@ -306,15 +330,15 @@
   },
   "active": "dcde24ebfb62ed2a",
   "lastOpenFiles": [
+    "永久笔记(permanent note)/街霸6-隆学习笔记.md",
+    "永久笔记(permanent note)/街霸6-XX学习笔记.md",
     "永久笔记(permanent note)/街霸学习笔记.md",
     "永久笔记(permanent note)/街霸6-朱莉学习笔记.md",
     "永久笔记(permanent note)/街霸6-卢克学习笔记.md",
     "瞬时笔记(fleetting note)/街霸6每日练习记录.md",
-    "永久笔记(permanent note)/街霸6-XX学习笔记.md",
     "永久笔记(permanent note)/街霸6-不知火舞学习笔记.md",
     "永久笔记(permanent note)/街霸6-ALEX学习笔记.md",
     "永久笔记(permanent note)/街霸6-XX学习笔记 1.md",
-    "永久笔记(permanent note)/街霸6-隆学习笔记.md",
     "永久笔记(permanent note)/街霸6-金伯利学习笔记.md",
     "永久笔记(permanent note)/街霸6-雅思敏学习笔记.md",
     "街霸6博弈论.md",
