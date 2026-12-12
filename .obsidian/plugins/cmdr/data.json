@@ -74,6 +74,8 @@
   ],
   "macros": [],
   "explorer": [],
+  "emptyState": [],
+  "textToolbarCommands": [],
   "hide": {
     "statusbar": [],
     "leftRibbon": [
@@ -82,7 +84,9 @@
       "Open command palette",
       "Templater",
       "Open graph view"
-    ]
+    ],
+    "editorMenuItems": [],
+    "fileMenuItems": []
   },
   "spacing": "8",
   "advancedToolbar": {
@@ -94,5 +98,6 @@
     "mappedIcons": [],
     "tooltips": false,
     "heightOffset": 0
-  }
+  },
+  "spacingReset": true
 }

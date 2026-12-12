@@ -32,79 +32,7 @@
             }
           },
           {
-            "id": "d6c16752ffa10d9c",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "永久笔记(permanent note)/街霸6-豪鬼学习笔记.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": true,
-                "backlinkOpts": {
-                  "collapseAll": false,
-                  "extraContext": false,
-                  "sortOrder": "alphabetical",
-                  "showSearch": false,
-                  "searchQuery": "",
-                  "backlinkCollapsed": false,
-                  "unlinkedCollapsed": true
-                }
-              },
-              "icon": "lucide-file",
-              "title": "街霸6-豪鬼学习笔记"
-            }
-          },
-          {
-            "id": "e25eb8c67dd42689",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "永久笔记(permanent note)/街霸6-肯学习笔记.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": true,
-                "backlinkOpts": {
-                  "collapseAll": false,
-                  "extraContext": false,
-                  "sortOrder": "alphabetical",
-                  "showSearch": false,
-                  "searchQuery": "",
-                  "backlinkCollapsed": false,
-                  "unlinkedCollapsed": true
-                }
-              },
-              "icon": "lucide-file",
-              "title": "街霸6-肯学习笔记"
-            }
-          },
-          {
-            "id": "53e3e6ef2209b025",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "永久笔记(permanent note)/街霸6-隆学习笔记.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": true,
-                "backlinkOpts": {
-                  "collapseAll": false,
-                  "extraContext": false,
-                  "sortOrder": "alphabetical",
-                  "showSearch": false,
-                  "searchQuery": "",
-                  "backlinkCollapsed": false,
-                  "unlinkedCollapsed": true
-                }
-              },
-              "icon": "lucide-file",
-              "title": "街霸6-隆学习笔记"
-            }
-          },
-          {
-            "id": "da2fa60c1cc94478",
+            "id": "b061650728722fdd",
             "type": "leaf",
             "state": {
               "type": "markdown",
@@ -128,12 +56,12 @@
             }
           },
           {
-            "id": "5f19858d6b478cdb",
+            "id": "980cfc3a0ede826b",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "永久笔记(permanent note)/街霸6-XX学习笔记.md",
+                "file": "永久笔记(permanent note)/街霸6-朱莉学习笔记.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": true,
@@ -148,11 +76,11 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "街霸6-XX学习笔记"
+              "title": "街霸6-朱莉学习笔记"
             }
           }
         ],
-        "currentTab": 1
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -212,7 +140,7 @@
               "type": "recent-files",
               "state": {},
               "icon": "clock",
-              "title": "Recent Files"
+              "title": "Recent files"
             }
           },
           {
@@ -226,7 +154,7 @@
             }
           }
         ],
-        "currentTab": 1
+        "currentTab": 3
       }
     ],
     "direction": "horizontal",
@@ -339,13 +267,13 @@
             }
           },
           {
-            "id": "dcde24ebfb62ed2a",
+            "id": "64ac10cc9f2008bc",
             "type": "leaf",
             "state": {
               "type": "review-queue-list-view",
               "state": {},
-              "icon": "SpacedRepIcon",
-              "title": "笔记复习序列"
+              "icon": "lucide-ghost",
+              "title": "review-queue-list-view"
             }
           }
         ],
@@ -376,14 +304,14 @@
       "periodic-notes:Open this week": false
     }
   },
-  "active": "dcde24ebfb62ed2a",
+  "active": "64ac10cc9f2008bc",
   "lastOpenFiles": [
-    "永久笔记(permanent note)/街霸6-XX学习笔记.md",
-    "永久笔记(permanent note)/街霸6-豪鬼学习笔记.md",
-    "永久笔记(permanent note)/街霸学习笔记.md",
-    "永久笔记(permanent note)/街霸6-肯学习笔记.md",
-    "永久笔记(permanent note)/街霸6-隆学习笔记.md",
     "永久笔记(permanent note)/街霸6-朱莉学习笔记.md",
+    "永久笔记(permanent note)/街霸学习笔记.md",
+    "永久笔记(permanent note)/街霸6-XX学习笔记.md",
+    "永久笔记(permanent note)/街霸6-隆学习笔记.md",
+    "永久笔记(permanent note)/街霸6-肯学习笔记.md",
+    "永久笔记(permanent note)/街霸6-豪鬼学习笔记.md",
     "永久笔记(permanent note)/街霸6-卢克学习笔记.md",
     "瞬时笔记(fleetting note)/街霸6每日练习记录.md",
     "永久笔记(permanent note)/街霸6-不知火舞学习笔记.md",

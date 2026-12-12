@@ -26,6 +26,9 @@
     "excalidraw-embeddable-theme": "text",
     "excalidraw-open-md": "checkbox",
     "excalidraw-embed-md": "checkbox",
-    "create date": "text"
+    "create date": "text",
+    "excalidraw-anchors": "multitext",
+    "excalidraw-thumbnail": "text",
+    "excalidraw-export-internal-links": "checkbox"
   }
 }
