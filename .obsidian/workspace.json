@@ -32,30 +32,6 @@
             }
           },
           {
-            "id": "b1d9d149c86399dd",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "永久笔记(permanent note)/街霸6-肯学习笔记.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": true,
-                "backlinkOpts": {
-                  "collapseAll": false,
-                  "extraContext": false,
-                  "sortOrder": "alphabetical",
-                  "showSearch": false,
-                  "searchQuery": "",
-                  "backlinkCollapsed": false,
-                  "unlinkedCollapsed": true
-                }
-              },
-              "icon": "lucide-file",
-              "title": "街霸6-肯学习笔记"
-            }
-          },
-          {
             "id": "b061650728722fdd",
             "type": "leaf",
             "state": {
@@ -77,6 +53,30 @@
               },
               "icon": "lucide-file",
               "title": "街霸6-朱莉学习笔记"
+            }
+          },
+          {
+            "id": "4886207acab8c65d",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "永久笔记(permanent note)/街霸6-XX学习笔记.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "icon": "lucide-file",
+              "title": "街霸6-XX学习笔记"
             }
           }
         ],
@@ -306,12 +306,12 @@
   },
   "active": "64ac10cc9f2008bc",
   "lastOpenFiles": [
-    "永久笔记(permanent note)/街霸6-肯学习笔记.md",
-    "永久笔记(permanent note)/街霸学习笔记.md",
     "永久笔记(permanent note)/街霸6-朱莉学习笔记.md",
+    "永久笔记(permanent note)/街霸6-XX学习笔记.md",
+    "永久笔记(permanent note)/街霸学习笔记.md",
+    "永久笔记(permanent note)/街霸6-肯学习笔记.md",
     "永久笔记(permanent note)/街霸6-ALEX学习笔记.md",
     "永久笔记(permanent note)/街霸6-拉希德学习笔记.md",
-    "永久笔记(permanent note)/街霸6-XX学习笔记.md",
     "永久笔记(permanent note)/街霸6-XX学习笔记 1.md",
     "永久笔记(permanent note)/街霸6-隆学习笔记.md",
     "永久笔记(permanent note)/街霸6-豪鬼学习笔记.md",
